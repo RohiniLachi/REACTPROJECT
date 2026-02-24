@@ -1,0 +1,14 @@
+.hero{
+    text-align:center;
+    padding:60px 20px;
+
+}
+.hero h1{
+    font-size:40px;
+    color:#2a5298;
+    margin-bottom: 15px;
+}
+.hero p{
+    font-size:18px;
+    color:#555;
+}

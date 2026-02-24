@@ -1,0 +1,72 @@
+/* Center the form on page */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+/* Card style */
+.register-card {
+    width: 400px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.register-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Title */
+.register-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2a5298;
+    font-size: 24px;
+}
+
+/* Label */
+.register-card label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Input */
+.register-card input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+.register-card input:focus {
+    border-color: #2a5298;
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.3);
+}
+
+/* Button */
+.register-card button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-card button:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
